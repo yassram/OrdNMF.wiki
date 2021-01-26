@@ -12,7 +12,7 @@ The goal of this repository is to check the **reproducibility of the results** o
 ## Journal of experimentations
 <ul>
       <li><a href="https://github.com/yassram/OrdNMF/wiki/Entry-0">Entry 0</a> - 19/12/2020</li>
-      <li><a href="https://github.com/yassram/OrdNMF/wiki/Entry-1">Entry 1</a> - 19/12/2020</li>
+      <li><a href="https://github.com/yassram/OrdNMF/wiki/Entry-1">Entry 1</a> - 20/12/2020</li>
       <li><a href="https://github.com/yassram/OrdNMF/wiki/Entry-2">Entry 2</a> - 19/12/2020</li>
       <li><a href="https://github.com/yassram/OrdNMF/wiki/Entry-3">Entry 3</a> - 19/12/2020</li>
       <li><a href="https://github.com/yassram/OrdNMF/wiki/Entry-4">Entry 4</a> - 19/12/2020</li>
