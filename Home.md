@@ -18,3 +18,20 @@ The goal of this repository is to check the **reproducibility of the results** o
       <li><a href="https://github.com/yassram/OrdNMF/wiki/Entry-4">Entry 4</a> - 19/12/2020</li>
       <li><a href="https://github.com/yassram/OrdNMF/wiki/Entry-5">Entry 5</a> - 19/12/2020</li>
  </ul>
+
+## Ressources:
+#### The "Ordinal Non-negative Matrix Factorization for Recommendation" **paper**: 
+- Olivier Gouvert, Thomas Oberlin, Cédric Févotte
+- https://arxiv.org/abs/2006.01034 
+
+#### The **PhD thesis** "Factorisation bayésienne de matrices pour le filtrage collaboratif": https://oatao.univ-toulouse.fr/25879/1/Gouvert_Olivier.pdf 
+- M. OLIVIER GOUVERT
+
+#### The paper's **code base**: 
+- https://github.com/Oligou/OrdNMF
+
+## Authors:
+- Yassir Ramdani: yassir.ramdani@epita.fr
+- Amine Heffar: amine.heffar@epita.fr
+- Mamoune El Habbari: mamoune.el-habbari@epita.fr
+- Rayane Amrouche: rayane.amrouche@epita.fr
