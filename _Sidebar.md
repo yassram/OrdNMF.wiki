@@ -3,7 +3,7 @@
   <li><a href="https://github.com/yassram/OrdNMF/wiki/OrdNMF-Reproducibility">Journal of experimentation</a><\li>
     <ul>
       <li><a href="https://github.com/yassram/OrdNMF/wiki/Entry-0">Entry 0</a> - 19/12/2020</li>
-      <li><a href="https://github.com/yassram/OrdNMF/wiki/Entry-1">Entry 1</a> - 19/12/2020</li>
+      <li><a href="https://github.com/yassram/OrdNMF/wiki/Entry-1">Entry 1</a> - 20/12/2020</li>
       <li><a href="https://github.com/yassram/OrdNMF/wiki/Entry-2">Entry 2</a> - 19/12/2020</li>
       <li><a href="https://github.com/yassram/OrdNMF/wiki/Entry-3">Entry 3</a> - 19/12/2020</li>
       <li><a href="https://github.com/yassram/OrdNMF/wiki/Entry-4">Entry 4</a> - 19/12/2020</li>
