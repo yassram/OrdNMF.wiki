@@ -1,3 +1,7 @@
+<p align="center">
+<img src="https://github.com/yassram/OrdNMF/blob/master/imgs/logo.png?raw=true" width="45%" alt="Epita SCIA Papers With Code"/>
+</p>
+
 ## OrdNMF Reproducibility
 The goal of this repository is to check the **reproducibility of the results** of the **[Ordinal Non-negative Matrix Factorization for Recommendation](https://arxiv.org/abs/2006.01034) paper**.
 
