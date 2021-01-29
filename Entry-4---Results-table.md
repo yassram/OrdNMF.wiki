@@ -1,4 +1,4 @@
-### 20/12/2020
+### 29/01/2021
 - Synthetic data-set: MovieLens 100K movie ratings. Stable benchmark dataset. 100,000 ratings from 1000 users on 1700 movies. Released 4/1998: https://grouplens.org/datasets/movielens/
 - Tests on MovieLens 100K with different seeds [0, 1, 2, 3, 4].
 - The mean of the experimental results.
