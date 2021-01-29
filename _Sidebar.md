@@ -1,5 +1,5 @@
 <ul>
-  <li><a href="https://github.com/yassram/OrdNMF/wiki/OrdNMF-Reproducibility">OrdNMF Reproducibility</a><\li>
+  <li><a href="https://github.com/yassram/OrdNMF/wiki">OrdNMF Reproducibility</a><\li>
   <li><a href="https://github.com/yassram/OrdNMF/wiki/OrdNMF-Reproducibility">Journal of experimentation</a><\li>
     <ul>
       <li><a href="https://github.com/yassram/OrdNMF/wiki/Entry-0">Entry 0</a> - 19/12/2020</li>
