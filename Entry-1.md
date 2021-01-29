@@ -1,4 +1,4 @@
-### 20/12/2020
+### 26/01/2021
 - Testing the code on a `Python2` pipenv, several problems:
     - hard coded file names not found in the repository
     - jupyter notebook doesn't save by default, so the code needs to be changed
