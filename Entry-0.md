@@ -7,7 +7,7 @@
 The first day we focused on preprocessing of the data:
 
   1. Utils
-  > ``Get_count`` and ``filter_triplets ``are function well known in the recommender system. The objective is to count the interaction between users and items and then allow to filter only informative data. ``Make_csr ``will make dataframes as a “sparse matrix” with the library scipy.
+  ``Get_count`` and ``filter_triplets ``are function well known in the recommender system. The objective is to count the interaction between users and items and then allow to filter only informative data. ``Make_csr ``will make dataframes as a “sparse matrix” with the library scipy.
 
   2. Process
 
