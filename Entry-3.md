@@ -15,7 +15,7 @@
      Y_test is neither tested nor used in the code or in the results.
 
   3. Score
-     Rec_val function and so NDCG are computed and shown in a table to compare this metrics with others models.
+     Rec_val function and NDCG are computed and shown in a table to compare these metrics with other models.
 
 - Testing the code on a `Python2` pipenv, several problems:
 
