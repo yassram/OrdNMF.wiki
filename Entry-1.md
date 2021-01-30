@@ -23,14 +23,14 @@
      Y_test.eliminate_zeros()
      ```
 
-     After creating 2 copies of Y (Y_train and Y_test), this portion of code apply the mask by replacing masked data by 0. Now by using `eliminate_zeros` we will be removing test data from the training matrix and train data from the test matrix. ``Eliminate_zeros ``will also obviously remove non informative data that is neither usefull for training and test.
+     After creating 2 copies of Y (Y_train and Y_test), this portion of code applies the mask by replacing masked data by 0. Now by using `eliminate_zeros` we will be removing test data from the training matrix and train data from the test matrix. ``Eliminate_zeros ``will also obviously remove non informative data that is neither useful for training nor for test.
 
   2. Rec_val
 
-     A lot of known function in recommender system used as metrics. This portion of code is used to obtain the tables 2 and 3 in the paper.
+     A lot of popular functions in recommender systems used as metrics. This portion of code is used to obtain the tables 2 and 3 in the paper.
 
-     Thus, from the trained model and thus the W and H matrix obtained, as well as the thresholds also updated, these function will evaluate the model using NDCG.
+     Thus, from the trained model and thus the W and H matrix obtained, as well as the thresholds also updated, these functions will evaluate the model using NDCG.
 
-     The function ``_make_prediction ``is used to get prediction from these matrixes. Then precision at k, recall at k, mean percentile rank at k, average precision at k, mean average precision at k and mean reciprocal rank at k are computed. All these function are batched and called iteratively. By using metrics at k the authors can have a better understanding at different scale of a metrics.
+     The function ``_make_prediction ``is used to get prediction from these matrices. Then precision at k, recall at k, mean percentile rank at k, average precision at k, mean average precision at k and mean reciprocal rank at k are computed. All these functions are batched and called iteratively. By using metrics at k the authors can have a better understanding at different scale of  metrics.
 
      NDCG is then computed in a specific function. Because in our tests some data is used binarized, quantized or raw, different version of NDCG are coded to adapt to the data.
