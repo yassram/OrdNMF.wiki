@@ -34,12 +34,3 @@
      The function ``_make_prediction ``is used to get prediction from these matrixes. Then precision at k, recall at k, mean percentile rank at k, average precision at k, mean average precision at k and mean reciprocal rank at k are computed. All these function are batched and called iteratively. By using metrics at k the authors can have a better understanding at different scale of a metrics.
 
      NDCG is then computed in a specific function. Because in our tests some data is used binarized, quantized or raw, different version of NDCG are coded to adapt to the data.
-
-- Testing the code on a `Python2` pipenv, several problems:
-
-  - hard coded file names not found in the repository
-  - jupyter notebook doesn't save by default, so the code needs to be changed
-  - after modifying the notebook, the file is not saved in the appropriate directory
-  - it doesn't even have the same name as the hard coded one
-
-- Paper's base code translation to `Python3` to fix execution issues while keeping the same algorithm / patterns.
